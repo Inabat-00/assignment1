@@ -37,6 +37,8 @@ public class MergeSort {
             }
         }
 
+
+
         while (i <= mid) {
             buffer[k++] = array[i++];
         }
